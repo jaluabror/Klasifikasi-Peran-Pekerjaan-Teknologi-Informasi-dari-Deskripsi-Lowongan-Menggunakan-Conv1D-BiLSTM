@@ -1,0 +1,8 @@
+layer,output,aktivasi,parameter
+Embedding,"(400, 128)",-,1071488
+Conv1D (k=5),"(400, 128)",ReLU,82048
+MaxPool1D,"(200, 128)",-,0
+BiLSTM,"(200, 128)",tanh/sigmoid,99328
+Global max pool,"(128,)",-,0
+Dense,"(64,)",ReLU,8256
+Output,"(15,)",Softmax (di loss),975
